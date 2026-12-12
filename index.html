@@ -4,12 +4,12 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Jaime Segovia</title>
-<meta name="description" content="Jaime Segovia, product leader who builds. Small web games, discovery and personalization work, and AI-native product development.">
+<meta name="description" content="Jaime Segovia, product leader at IGN Entertainment. Company direction and roadmaps, discovery and personalization, product work run by AI agents, and games built on the side.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Instrument+Sans:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap">
 <style>
-/* Layout: a tabletop. Name and thesis beside a hex board; then a playground of games, a few case files, a short note on how I build. */
+/* Layout: a tabletop. Name and thesis beside a hex board; then case files, how I lead, a playground of games, writing. */
 :root{
   --bg:#eef0f4; --surface:#ffffff; --ink:#1a1f2e; --muted:#586078; --line:#d6dae4;
   --accent:#b9821f; --accent-ink:#ffffff;
@@ -68,23 +68,14 @@ section{padding-block:56px;border-top:1px solid var(--line)}
 .head p{color:var(--muted);max-width:46ch}
 
 /* playground */
-.game{display:grid;grid-template-columns:1fr 1fr;background:var(--surface);border:1px solid var(--line);border-radius:18px;overflow:hidden}
-.game > div{min-width:0}
-.game-art{background:var(--sea);position:relative;min-height:300px}
-.game-art canvas{position:absolute;inset:0;width:100%;height:100%}
-.game-body{padding:32px;display:flex;flex-direction:column;gap:16px}
-.game-body h3{font-size:32px;font-weight:800;letter-spacing:-.02em}
 .facts{display:flex;flex-wrap:wrap;gap:8px}
 .chip{font-family:var(--mono);font-size:12px;padding:4px 10px;border-radius:999px;border:1px solid var(--line);color:var(--muted)}
 .chip i{display:inline-block;width:8px;height:8px;border-radius:2px;margin-right:6px;vertical-align:0}
-.game-body dl{display:grid;grid-template-columns:auto 1fr;gap:6px 16px;margin:0;font-size:15px}
-.game-body dt{color:var(--muted)}
-.game-body dd{margin:0}
 .next{margin-top:18px;display:flex;align-items:center;gap:14px;padding:18px 22px;border:1.5px dashed var(--line);border-radius:18px;color:var(--muted);font-size:15px}
 .next svg{flex:none}
 
 /* case files */
-.cases{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.cases{display:grid;grid-template-columns:repeat(2,1fr);gap:36px 40px}
 .case{display:flex;flex-direction:column;gap:12px;padding-top:18px;border-top:3px solid var(--ink);min-width:0}
 .case h3{font-size:22px;font-weight:700;letter-spacing:-.01em}
 .case p{color:var(--muted);font-size:15.5px}
@@ -100,6 +91,24 @@ section{padding-block:56px;border-top:1px solid var(--line)}
 .loop{margin-top:8px;display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
 .loop div{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:14px;font-size:14.5px}
 .loop strong{display:block;font-family:var(--display);font-size:16px;margin-bottom:2px}
+
+/* how I lead: workflow */
+.sub-h{font-size:20px;font-weight:700;margin-top:12px}
+.flow{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,1fr);gap:10px;counter-reset:step}
+.flow li{counter-increment:step;background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:14px;font-size:14.5px;color:var(--muted)}
+.flow li::before{content:counter(step,decimal-leading-zero);display:block;font-family:var(--mono);font-size:12px;color:var(--accent);margin-bottom:4px}
+.flow strong{display:block;font-family:var(--display);font-size:16px;color:var(--ink)}
+
+/* playground cards */
+.games{display:grid;grid-template-columns:repeat(2,1fr);gap:20px}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:18px;overflow:hidden;display:flex;flex-direction:column;min-width:0}
+.card-art{height:160px;position:relative;overflow:hidden}
+.card-art canvas,.card-art svg{position:absolute;inset:0;width:100%;height:100%;display:block}
+.card-body{padding:24px;display:flex;flex-direction:column;gap:12px;flex:1}
+.card-body h3{font-size:26px;font-weight:800;letter-spacing:-.02em}
+.card-body p:not(.label){color:var(--muted);font-size:15.5px}
+.card .actions{margin-top:auto;padding-top:4px}
+.next a{color:var(--ink)}
 
 /* path */
 .path{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:18px}
@@ -120,15 +129,15 @@ footer{padding-block:28px 40px;color:var(--muted);font-size:14px}
 @media (max-width:860px){
   .hero{grid-template-columns:1fr;padding-block:16px 48px}
   .board{justify-self:start;max-width:320px;order:-1}
-  .game{grid-template-columns:1fr}
-  .game-art{min-height:220px}
   .cases{grid-template-columns:1fr;gap:32px}
+  .games{grid-template-columns:1fr}
+  .flow{grid-template-columns:repeat(2,1fr)}
   .build{grid-template-columns:1fr;gap:20px}
 }
 @media (max-width:480px){
   body{font-size:16px}
   .loop{grid-template-columns:1fr}
-  .game-body{padding:24px}
+  .flow{grid-template-columns:1fr}
 }
 </style>
 </head>
@@ -138,9 +147,10 @@ footer{padding-block:28px 40px;color:var(--muted);font-size:14px}
   <header class="top">
     <span class="mark">Jaime Segovia</span>
     <nav class="nav" aria-label="Sections">
-      <a href="#playground">Playground</a>
       <a href="#work">Work</a>
-      <a href="#build">How I build</a>
+      <a href="#lead">How I lead</a>
+      <a href="#playground">Playground</a>
+      <a href="#writing">Writing</a>
       <a href="#contact">Contact</a>
     </nav>
   </header>
@@ -150,9 +160,9 @@ footer{padding-block:28px 40px;color:var(--muted);font-size:14px}
       <p class="label">Product leader · Los Angeles</p>
       <h1>I lead product.<br>I also <em>build</em> things.</h1>
       <p class="lede">Twelve years shipping consumer products for gamers, fans and readers.</p>
-      <p class="sub">I head product at IGN Entertainment, where I lead Product Management, Design and Operations. On the side I make small web games, built by directing AI coding tools. This page collects both.</p>
+      <p class="sub">I head product at IGN Entertainment, across IGN, Map Genie and HowLongToBeat, where I lead Product Management, Design and Operations. I help set the company's direction, turn it into a roadmap, and run my team's product work with AI agents. On the side I build games the same way.</p>
       <div class="actions">
-        <a class="btn primary" href="#playground">Play something</a>
+        <a class="btn primary" href="#work">See my work</a>
         <a class="btn" href="https://www.linkedin.com/in/jaime-segovia/" target="_blank" rel="noopener">LinkedIn</a>
       </div>
     </div>
@@ -160,52 +170,17 @@ footer{padding-block:28px 40px;color:var(--muted);font-size:14px}
   </div>
 </div>
 
-<section id="playground">
-  <div class="wrap">
-    <div class="head">
-      <h2>Playground</h2>
-      <p>Small, free games and web experiences. No downloads, no accounts, no ads.</p>
-    </div>
-
-    <article class="game">
-      <div class="game-art" aria-hidden="true"><canvas id="game-board"></canvas></div>
-      <div class="game-body">
-        <p class="label">Game 01 · Released January 2026</p>
-        <h3>Settlers of Oregon</h3>
-        <p>A hex-based strategy board game you play in the browser. Gather resources, trade, build settlements, and race to the win.</p>
-        <div class="facts">
-          <span class="chip"><i style="background:var(--wood)"></i>Strategy</span>
-          <span class="chip"><i style="background:var(--wheat)"></i>Trading</span>
-          <span class="chip"><i style="background:var(--brick)"></i>Browser</span>
-        </div>
-        <dl>
-          <dt>Built with</dt><dd>Cursor, directing AI coding agents</dd>
-          <dt>What I explored</dt><dd>How far one product person can take a full game loop with AI as the engineering team</dd>
-        </dl>
-        <div class="actions" style="margin-top:4px">
-          <a class="btn primary" href="https://hexhobbyist.com/" target="_blank" rel="noopener">Play at hexhobbyist.com</a>
-        </div>
-      </div>
-    </article>
-
-    <div class="next">
-      <svg width="28" height="32" viewBox="0 0 28 32" aria-hidden="true"><path d="M14 1 27 8.5v15L14 31 1 23.5v-15Z" fill="none" stroke="currentColor" stroke-width="1.5" stroke-dasharray="3 3"/></svg>
-      <span>More experiences are in progress. New games land here as they ship.</span>
-    </div>
-  </div>
-</section>
-
 <section id="work">
   <div class="wrap">
     <div class="head">
       <h2>Selected work</h2>
-      <p>A few projects from my day job and what changed because of them.</p>
+      <p>What I've led recently, and what changed because of it.</p>
     </div>
     <div class="cases">
       <article class="case">
-        <p class="label">IGN Entertainment</p>
+        <p class="label">IGN Entertainment · Direction</p>
         <h3>Rebuilding how fans find content</h3>
-        <p>I built the company product roadmap with IGN's executives and directed the modernization that came out of it: new search, navigation, personalization, Shorts and Daily Games.</p>
+        <p>Two years running I've been part of IGN's executive planning, helping set the company's direction through 2028. I built the product roadmap with IGN's executives and directed the modernization that came out of it: new search, navigation, personalization, Shorts and Daily Games.</p>
         <ul>
           <li>More readers, especially on mobile, now use navigation to reach content</li>
           <li>Logged-in readers get personalized recommendations through For You</li>
@@ -213,7 +188,17 @@ footer{padding-block:28px 40px;color:var(--muted);font-size:14px}
         </ul>
       </article>
       <article class="case">
-        <p class="label">IGN Entertainment</p>
+        <p class="label">IGN Entertainment · New products</p>
+        <h3>New products, built with partners</h3>
+        <p>Beyond modernizing what exists, I take new products from idea to launch, working across editorial, game-help and outside partners.</p>
+        <ul>
+          <li>Launched Franchise Hub, a brand-new IGN product</li>
+          <li>Shipped the Official GTA VI guide with IGN's Game Help team and Rockstar</li>
+          <li>Lead product for IGN's game-help brands, Map Genie and HowLongToBeat</li>
+        </ul>
+      </article>
+      <article class="case">
+        <p class="label">IGN Entertainment · AI agents</p>
         <h3>Product work run by AI agents</h3>
         <p>I lead the product side of IGN's shift to AI agents across software delivery. Agents take work from intake to PRD to ready tickets, with a person approving every risky step.</p>
         <ul>
@@ -236,19 +221,106 @@ footer{padding-block:28px 40px;color:var(--muted);font-size:14px}
   </div>
 </section>
 
-<section id="build">
+<section id="lead">
   <div class="wrap build">
     <div>
       <p class="label">Process</p>
-      <h2>How I build</h2>
+      <h2>How I lead</h2>
     </div>
     <div class="prose">
-      <p>I'm a product person, not an engineer. I work by directing AI tools: Cursor and Claude Code for building, and a set of agents for the product work around it.</p>
-      <p>The rule I keep, at work and on side projects, is that agents do the work and a person makes the call. Every change gets checked, risky steps wait for approval, and nothing touches a live system until it has run in a test.</p>
+      <p>I'm a product person, not an engineer. I lead by getting the direction right, then giving a small team more reach than its size, with AI agents doing much of the work and people making the calls.</p>
       <div class="loop">
-        <div><strong>Shape</strong>Write the spec until the decisions are made.</div>
-        <div><strong>Build</strong>Agents write and review the code.</div>
-        <div><strong>Play</strong>Test it like a player, then iterate.</div>
+        <div><strong>Direction first</strong>Agree on where the company is going before arguing about features.</div>
+        <div><strong>Small team, big reach</strong>Agents give PMs and designers the leverage of a much larger team.</div>
+        <div><strong>People make the call</strong>Agents do the work. A person approves every risky step.</div>
+      </div>
+      <h3 class="sub-h">How the work moves</h3>
+      <p>The same loop runs my product work at IGN and my games at home. Every change gets checked by a second agent, risky steps wait for approval, and nothing touches a live system until it has run in a test.</p>
+      <ol class="flow" aria-label="Workflow">
+        <li><strong>Intake</strong>A request comes in</li>
+        <li><strong>Approve</strong>A person decides it's worth doing</li>
+        <li><strong>Spec</strong>Agents draft the PRD until the decisions are made</li>
+        <li><strong>Build</strong>Agents write the code and tests, a second agent reviews</li>
+        <li><strong>Research</strong>Agents play it and review sessions like a research moderator</li>
+        <li><strong>Ship</strong>Real people try it, and we iterate</li>
+      </ol>
+    </div>
+  </div>
+</section>
+
+<section id="playground">
+  <div class="wrap">
+    <div class="head">
+      <h2>Playground</h2>
+      <p>Games I make on the side by directing AI tools. They keep my own building skills sharp, and they're where I try new ways of working before I bring them to a team.</p>
+    </div>
+
+    <div class="games">
+      <article class="card">
+        <div class="card-art" style="background:var(--sea)" aria-hidden="true"><canvas id="game-board"></canvas></div>
+        <div class="card-body">
+          <p class="label">Browser · Released January 2026</p>
+          <h3>Settlers of Oregon</h3>
+          <p>A hex-based strategy board game you play in the browser. Gather resources, trade, build settlements, and race to the win.</p>
+          <div class="facts"><span class="chip"><i style="background:var(--wood)"></i>Strategy</span><span class="chip"><i style="background:var(--brick)"></i>Play now</span></div>
+          <div class="actions"><a class="btn primary" href="https://hexhobbyist.com/" target="_blank" rel="noopener">Play at hexhobbyist.com</a></div>
+        </div>
+      </article>
+
+      <article class="card">
+        <div class="card-art" aria-hidden="true">
+          <svg viewBox="0 0 400 150" preserveAspectRatio="xMidYMid slice"><rect width="400" height="150" fill="#8ccfee"/><circle cx="320" cy="44" r="22" fill="#ffd45c"/><rect y="88" width="400" height="62" fill="#3d9ccb"/><path d="M0 112 Q100 100 200 112 T400 112 V150 H0Z" fill="#f1d39a"/><path d="M90 112 V70 M90 70 q-22 -6 -34 6 M90 70 q20 -10 34 2 M90 70 q-6 -18 -24 -20 M90 70 q8 -18 26 -16" stroke="#3f7d4e" stroke-width="5" fill="none" stroke-linecap="round"/><rect x="230" y="92" width="44" height="22" rx="3" fill="#b5523b"/><path d="M226 94 L252 78 L278 94Z" fill="#7a3426"/></svg>
+        </div>
+        <div class="card-body">
+          <p class="label">Fortnite · Live</p>
+          <h3>Sunny Shores Idle Tycoon</h3>
+          <p>An idle tycoon island in Fortnite. Built and published through Epic's creator tools to learn the creator side of a platform from the inside, from review to discovery.</p>
+          <div class="facts"><span class="chip"><i style="background:var(--wheat)"></i>Tycoon</span><span class="chip"><i style="background:var(--brick)"></i>Island 7257-6753-2957</span></div>
+          <div class="actions"><a class="btn primary" href="https://www.fortnite.com/creative/island-codes/7257-6753-2957" target="_blank" rel="noopener">See it on Fortnite</a></div>
+        </div>
+      </article>
+
+      <article class="card">
+        <div class="card-art" aria-hidden="true">
+          <svg viewBox="0 0 400 150" preserveAspectRatio="xMidYMid slice"><rect width="400" height="150" fill="#cfe8f3"/><rect y="104" width="400" height="46" fill="#4f8fb5"/><path d="M120 104 L160 46 L184 62 L214 30 L248 70 L270 58 L300 104Z" fill="#f4fbff" stroke="#9cc6dc" stroke-width="2"/><path d="M150 104 L176 118 L250 120 L282 104Z" fill="#a9d3e6" opacity=".7"/><circle cx="214" cy="68" r="6" fill="#e2b04c"/></svg>
+        </div>
+        <div class="card-body">
+          <p class="label">Steam · In development</p>
+          <h3>Big Melt</h3>
+          <p>An incremental automation game about melting an iceberg. Start with your hands, end with machines, all against the clock. Built for Steam Deck.</p>
+          <div class="facts"><span class="chip"><i style="background:var(--sea)"></i>Incremental</span><span class="chip"><i style="background:var(--ore)"></i>Coming to Steam</span></div>
+        </div>
+      </article>
+
+      <article class="card">
+        <div class="card-art" aria-hidden="true">
+          <svg viewBox="0 0 400 150" preserveAspectRatio="xMidYMid slice"><rect width="400" height="150" fill="#16110f"/><rect x="170" y="40" width="60" height="110" fill="#2a1f1b"/><rect x="180" y="52" width="40" height="98" fill="#090706"/><path d="M0 150 L170 120 L230 120 L400 150Z" fill="#231a16"/><circle cx="200" cy="96" r="3" fill="#b5523b"/><text x="24" y="40" fill="#8a2f22" font-family="JetBrains Mono, monospace" font-size="14" letter-spacing="4">P.M.</text></svg>
+        </div>
+        <div class="card-body">
+          <p class="label">Steam · In development</p>
+          <h3>P.M.</h3>
+          <p>A survival horror game in the style of the PS1 classics. A reporter, one long night, and a compound that should be empty. Built in Godot for Steam Deck.</p>
+          <div class="facts"><span class="chip"><i style="background:var(--brick)"></i>Survival horror</span><span class="chip"><i style="background:var(--ore)"></i>Coming to Steam</span></div>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section id="writing">
+  <div class="wrap build">
+    <div>
+      <p class="label">Notes</p>
+      <h2>Writing</h2>
+    </div>
+    <div class="prose">
+      <p>Short notes on leading product with AI agents: what works, what breaks, and what I'd do differently. New posts go up on LinkedIn first and are collected here.</p>
+      <!-- Add posts here, newest first:
+      <a class="post" href="POST_URL" target="_blank" rel="noopener"><span class="label">Month 2027</span><strong>Post title</strong></a>
+      -->
+      <div class="next">
+        <svg width="28" height="32" viewBox="0 0 28 32" aria-hidden="true"><path d="M14 1 27 8.5v15L14 31 1 23.5v-15Z" fill="none" stroke="currentColor" stroke-width="1.5" stroke-dasharray="3 3"/></svg>
+        <span>The first posts are on the way. <a href="https://www.linkedin.com/in/jaime-segovia/" target="_blank" rel="noopener">Follow on LinkedIn</a> to see them as they land.</span>
       </div>
     </div>
   </div>
