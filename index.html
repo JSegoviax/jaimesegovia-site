@@ -5,6 +5,19 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Jaime Segovia</title>
 <meta name="description" content="Jaime Segovia, product leader who builds. Small web games, discovery and personalization work, and AI-native product development.">
+<link rel="canonical" href="https://jaimesegovia.com/">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://jaimesegovia.com/">
+<meta property="og:title" content="Jaime Segovia · Product leader who builds">
+<meta property="og:description" content="Discovery, personalization and AI-native product work at IGN, plus games I build by directing AI tools.">
+<meta property="og:image" content="https://jaimesegovia.com/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Jaime Segovia: I lead product. I also build things.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Jaime Segovia · Product leader who builds">
+<meta name="twitter:description" content="Discovery, personalization and AI-native product work at IGN, plus games I build by directing AI tools.">
+<meta name="twitter:image" content="https://jaimesegovia.com/og.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Instrument+Sans:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap">
@@ -80,14 +93,19 @@ section{padding-block:56px;border-top:1px solid var(--line)}
 .game-body dl{display:grid;grid-template-columns:auto 1fr;gap:6px 16px;margin:0;font-size:15px}
 .game-body dt{color:var(--muted)}
 .game-body dd{margin:0}
+.game + .game{margin-top:20px}
+.island-art{background:linear-gradient(#7cc4e8 0%,#bfe6f5 55%,#2f8fb8 55%,#2a7aa3 100%)}
+.island-art svg{position:absolute;inset:0;width:100%;height:100%}
 .next{margin-top:18px;display:flex;align-items:center;gap:14px;padding:18px 22px;border:1.5px dashed var(--line);border-radius:18px;color:var(--muted);font-size:15px}
 .next svg{flex:none}
 
 /* case files */
-.cases{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.cases{display:grid;grid-template-columns:repeat(2,1fr);gap:40px 32px}
 .case{display:flex;flex-direction:column;gap:12px;padding-top:18px;border-top:3px solid var(--ink);min-width:0}
 .case h3{font-size:22px;font-weight:700;letter-spacing:-.01em}
 .case p{color:var(--muted);font-size:15.5px}
+.case p.goal{color:var(--ink)}
+.case p.goal b{font-family:var(--mono);font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--accent);margin-right:6px;font-weight:500}
 .case ul{margin:0;padding:0;list-style:none;display:flex;flex-direction:column;gap:8px}
 .case li{position:relative;padding-left:22px;font-size:15px}
 .case li::before{content:"";position:absolute;left:0;top:.45em;width:11px;height:12px;background:var(--accent);clip-path:polygon(50% 0,100% 25%,100% 75%,50% 100%,0 75%,0 25%)}
@@ -149,7 +167,7 @@ footer{padding-block:28px 40px;color:var(--muted);font-size:14px}
     <div>
       <p class="label">Product leader · Los Angeles</p>
       <h1>I lead product.<br>I also <em>build</em> things.</h1>
-      <p class="lede">Twelve years shipping consumer products for gamers, fans and readers.</p>
+      <p class="lede">13+ years shipping consumer products for gamers, fans and readers.</p>
       <p class="sub">I head product at IGN Entertainment, where I lead Product Management, Design and Operations. On the side I make small web games, built by directing AI coding tools. This page collects both.</p>
       <div class="actions">
         <a class="btn primary" href="#playground">Play something</a>
@@ -164,7 +182,7 @@ footer{padding-block:28px 40px;color:var(--muted);font-size:14px}
   <div class="wrap">
     <div class="head">
       <h2>Playground</h2>
-      <p>Small, free games and web experiences. No downloads, no accounts, no ads.</p>
+      <p>Small, free games and experiences I build and ship myself, from the browser to Fortnite.</p>
     </div>
 
     <article class="game">
@@ -188,6 +206,40 @@ footer{padding-block:28px 40px;color:var(--muted);font-size:14px}
       </div>
     </article>
 
+    <article class="game">
+      <div class="game-art island-art" aria-hidden="true">
+        <svg viewBox="0 0 400 300" preserveAspectRatio="xMidYMid slice">
+          <circle cx="320" cy="62" r="30" fill="#ffd45a"/>
+          <ellipse cx="200" cy="178" rx="150" ry="26" fill="#f1d38c"/>
+          <ellipse cx="200" cy="172" rx="110" ry="16" fill="#86b356"/>
+          <path d="M150 168c2-30 6-55 16-78" stroke="#7a5a32" stroke-width="7" fill="none" stroke-linecap="round"/>
+          <path d="M166 90c-22-4-40 4-50 16 18-6 34-6 50-16Zm0 0c16-14 36-16 50-10-18 2-34 6-50 10Zm0 0c-6-18-2-32 8-42-2 16-4 28-8 42Zm0 0c18 0 32 10 38 22-14-8-26-12-38-22Z" fill="#3f7d4e"/>
+          <rect x="222" y="134" width="44" height="34" rx="3" fill="#b5523b"/>
+          <path d="M216 136l28-22 28 22Z" fill="#7c8294"/>
+          <rect x="238" y="148" width="12" height="20" fill="#1a1f2e"/>
+          <path d="M40 218q20-8 40 0t40 0M260 230q20-8 40 0t40 0" stroke="#ffffff" stroke-opacity=".6" stroke-width="3" fill="none" stroke-linecap="round"/>
+        </svg>
+      </div>
+      <div class="game-body">
+        <p class="label">Game 02 · Released November 2026 · Fortnite</p>
+        <h3>Sunny Shores Idle Tycoon</h3>
+        <p>An idle tycoon island in Fortnite. Start with a beach stand, reinvest your earnings, and automate your way to a seaside empire.</p>
+        <div class="facts">
+          <span class="chip"><i style="background:var(--wheat)"></i>Idle</span>
+          <span class="chip"><i style="background:var(--wood)"></i>Tycoon</span>
+          <span class="chip"><i style="background:var(--ore)"></i>Fortnite / UEFN</span>
+        </div>
+        <dl>
+          <dt>Built with</dt><dd>UEFN and Verse, directing Claude Code</dd>
+          <dt>What I explored</dt><dd>The full creator path in Fortnite: building, Epic's content review, publishing, and competing for clicks in Discover</dd>
+          <dt>Island code</dt><dd><code style="font-family:var(--mono)">7257-6753-2957</code></dd>
+        </dl>
+        <div class="actions" style="margin-top:4px">
+          <a class="btn primary" href="https://www.fortnite.com/@clouducla/7257-6753-2957" target="_blank" rel="noopener">See it on fortnite.com</a>
+        </div>
+      </div>
+    </article>
+
     <div class="next">
       <svg width="28" height="32" viewBox="0 0 28 32" aria-hidden="true"><path d="M14 1 27 8.5v15L14 31 1 23.5v-15Z" fill="none" stroke="currentColor" stroke-width="1.5" stroke-dasharray="3 3"/></svg>
       <span>More experiences are in progress. New games land here as they ship.</span>
@@ -205,6 +257,7 @@ footer{padding-block:28px 40px;color:var(--muted);font-size:14px}
       <article class="case">
         <p class="label">IGN Entertainment</p>
         <h3>Rebuilding how fans find content</h3>
+        <p class="goal"><b>Goal</b>Help fans find more of what they came for, on every screen, and give them reasons to come back.</p>
         <p>I built the company product roadmap with IGN's executives and directed the modernization that came out of it: new search, navigation, personalization, Shorts and Daily Games.</p>
         <ul>
           <li>More readers, especially on mobile, now use navigation to reach content</li>
@@ -215,6 +268,7 @@ footer{padding-block:28px 40px;color:var(--muted);font-size:14px}
       <article class="case">
         <p class="label">IGN Entertainment</p>
         <h3>Product work run by AI agents</h3>
+        <p class="goal"><b>Goal</b>Ship more with a smaller team, without lowering the quality bar.</p>
         <p>I lead the product side of IGN's shift to AI agents across software delivery. Agents take work from intake to PRD to ready tickets, with a person approving every risky step.</p>
         <ul>
           <li>One agent does the work and another checks it</li>
@@ -223,11 +277,21 @@ footer{padding-block:28px 40px;color:var(--muted);font-size:14px}
         </ul>
       </article>
       <article class="case">
+        <p class="label">IGN Entertainment</p>
+        <h3>New products for game fans</h3>
+        <p class="goal"><b>Goal</b>Build new destinations for fans of the biggest games and franchises.</p>
+        <p>I launched Franchise Hub, a brand-new IGN product, and the Official GTA VI guide, working closely with IGN's Game Help team and Rockstar.</p>
+        <ul>
+          <li>Franchise Hub went from idea to launch as a new product line</li>
+          <li>The Official GTA VI guide shipped in partnership with Rockstar</li>
+        </ul>
+      </article>
+      <article class="case">
         <p class="label">Before IGN</p>
         <h3>Audiences, ad-tech and subscriptions</h3>
         <p>Fan voting at Ranker, programmatic ad products at Freestar, and a premium research platform at Investor's Business Daily.</p>
         <ul>
-          <li>Led Ranker.com, one of the web's largest fan-voting sites</li>
+          <li>Led product for Ranker.com, one of the web's largest fan-voting sites</li>
           <li>Led the team behind Wishbone, Mammoth Media's most popular app</li>
           <li>Shipped MarketSmith features that improved retention and grew revenue</li>
         </ul>
